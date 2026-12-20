@@ -12,9 +12,24 @@
       .wave {animation:float 9s ease-in-out infinite alternate}
       @keyframes float {from{transform:translateY(-5px)} to{transform:translateY(9px)}}
     }
-  </style>
+  @media(prefers-reduced-motion:no-preference){
+.ink path{stroke-dasharray:1 2;animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes p0{0.00%,0.06%{stroke-dashoffset:1;opacity:0}0.24%{opacity:1}0.95%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p179{0.00%,1.15%{stroke-dashoffset:1;opacity:0}1.34%{opacity:1}2.46%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p436{0.00%,2.72%{stroke-dashoffset:1;opacity:0}2.90%{opacity:1}5.28%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p877{0.00%,5.42%{stroke-dashoffset:1;opacity:0}5.60%{opacity:1}7.25%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1198{0.00%,7.37%{stroke-dashoffset:1;opacity:0}7.55%{opacity:1}8.80%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1443{0.00%,8.86%{stroke-dashoffset:1;opacity:0}9.05%{opacity:1}9.72%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1673{0.00%,10.27%{stroke-dashoffset:1;opacity:0}10.45%{opacity:1}10.54%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1873{0.00%,11.49%{stroke-dashoffset:1;opacity:0}11.67%{opacity:1}13.80%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2285{0.00%,14.00%{stroke-dashoffset:1;opacity:0}14.18%{opacity:1}15.40%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2525{0.00%,15.46%{stroke-dashoffset:1;opacity:0}15.65%{opacity:1}16.41%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2698{0.00%,16.52%{stroke-dashoffset:1;opacity:0}16.70%{opacity:1}17.37%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2860{0.00%,17.51%{stroke-dashoffset:1;opacity:0}17.69%{opacity:1}19.18%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+}
+</style>
   <defs><clipPath id="right"><rect x="715" width="485" height="280"/></clipPath>
-    <clipPath id="type"><rect class="role" x="50" y="181" width="630" height="54"/></clipPath>
+    <clipPath id="type"><rect class="role" x="50" y="205" width="630" height="54"/></clipPath>
     <linearGradient id="bg" x2="1" y2=".25">
       <stop stop-color="#06142f"/><stop offset=".6" stop-color="#0b2354"/><stop offset="1" stop-color="#123a84"/>
     </linearGradient>
@@ -61,10 +76,23 @@
     </g>
   </g>
   <g font-family="Segoe UI,Arial,sans-serif">
-    <path d="M56 59h45" stroke="#58e4eb" stroke-width="5"/>
-    <text x="119" y="66" fill="#9aebff" font-size="20" letter-spacing="3" font-weight="600">KIIT UNIVERSITY   /   COMPUTER SCIENCE</text>
-    <text x="51" y="161" font-size="85" fill="white" letter-spacing="-3" font-weight="700">Nirmalya Ghosh</text>
-    <text textLength="600" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)" x="56" y="218" font-size="28" fill="#cee3ff">Software engineering  ·  AI/ML  ·  Cybersecurity</text>
-    <rect class="cursor" x="665" y="193" width="3" height="30" fill="#58e4eb"/>
+    <path d="M56 42h45" stroke="#58e4eb" stroke-width="5"/>
+    <text x="119" y="49" fill="#9aebff" font-size="20" letter-spacing="3" font-weight="600">KIIT UNIVERSITY   /   COMPUTER SCIENCE</text>
+    <g class="ink" transform="translate(39 60) scale(1.07)" stroke="white"><g fill="none" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 91 Q29 119 53 62 Q63 35 66 31 Q57 46 44 47" pathLength="1" style="animation-name:p0"/>
+<path d="M65 31 C62 66 72 99 88 89 Q109 72 103 27 Q110 40 117 43" pathLength="1" style="animation-name:p179"/>
+<path d="M108 80 L122 62 C96 110 135 81 148 47 L136 59 L159 58 Q123 112 169 64 L156 90 Q208 33 178 81 Q215 45 198 75 Q193 102 223 68" pathLength="1" style="animation-name:p436"/>
+<path d="M248 62 Q237 48 214 76 Q207 100 246 63 Q225 113 276 57 Q307 18 282 31 Q235 116 281 74" pathLength="1" style="animation-name:p877"/>
+<path d="M291 64 Q286 53 277 77 Q273 103 311 55 Q279 140 267 119 Q262 108 319 76" pathLength="1" style="animation-name:p1198"/>
+<path d="M348 62 Q335 47 314 76 Q307 100 346 63 Q326 109 363 70" pathLength="1" style="animation-name:p1443"/>
+<path d="M125 53 L133 43" pathLength="1" style="animation-name:p1673"/>
+<path d="M442 39 C444 10 365 41 380 78 Q402 101 448 52 L441 59 C418 152 349 129 433 82 L448 80" pathLength="1" style="animation-name:p1873"/>
+<path d="M449 78 Q508 22 486 29 Q471 32 451 90 Q497 35 475 77 Q474 100 502 64" pathLength="1" style="animation-name:p2285"/>
+<path d="M516 63 C503 45 481 96 503 85 Q516 75 514 61 Q529 75 541 52" pathLength="1" style="animation-name:p2525"/>
+<path d="M551 62 Q565 41 533 60 Q526 67 541 75 Q547 84 522 92 L530 82" pathLength="1" style="animation-name:p2698"/>
+<path d="M549 78 Q606 22 586 29 Q573 30 550 90 Q595 35 574 77 Q571 101 599 69" pathLength="1" style="animation-name:p2860"/>
+</g></g>
+    <text textLength="600" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)" x="56" y="235" font-size="28" fill="#cee3ff">Software engineering  ·  AI/ML  ·  Cybersecurity</text>
+    <rect class="cursor" x="665" y="210" width="3" height="30" fill="#58e4eb"/>
   </g>
 </svg>

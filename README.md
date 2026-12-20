@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://nirmalya-portfolio.vercel.app/"><img src="assets/header.svg" width="100%" alt="Nirmalya Ghosh — Computer Science at KIIT University | Software engineering, AI/ML and cybersecurity"></a>
+  <a href="https://nirmalya-portfolio.vercel.app/"><img src="assets/header.svg?v=ink2" width="100%" alt="Nirmalya Ghosh — Computer Science at KIIT University | Software engineering, AI/ML and cybersecurity"></a>
 </p>
 
 <p align="center">
@@ -10,16 +10,39 @@
   <a href="mailto:nirmalyaghosh2127@gmail.com">Email</a>
 </p>
 
-<!-- about -->
+<!-- profile:start -->
+[![Nirmalya Ghosh · Second-year Computer Science at KIIT · Open to internships and research in software engineering, AI/ML and cybersecurity](assets/about.svg?v=edu1)](https://nirmalya-portfolio.vercel.app/recruiter)
 
-[![Nirmalya Ghosh · Second-year Computer Science at KIIT · Open to internships and research in software engineering, AI/ML and cybersecurity](assets/about.svg)](https://nirmalya-portfolio.vercel.app/recruiter)
+## Education
+
+[![2025 – 2029 · KIIT University · Bhubaneswar · B.Tech in Computer Science and Engineering · Year 2 · Semester 4. 2023 – 2025 · Beachwood School · CBSE Class XII · Mathematics and Computer Science. 2012 – 2023 · St. Xavier’s School · ICSE Class X · 95%](assets/education.svg?v=edu1)](https://nirmalya-portfolio.vercel.app/#journey)
+
+## Technical skills
+
+[![Programming · Python · C++ · C · Java · Kotlin · TypeScript. AI and machine learning · PyTorch · XGBoost · SHAP · Data analysis. Web and mobile · React · Next.js · FastAPI · Jetpack Compose. Cloud and databases · AWS Lambda · DynamoDB · MongoDB · Supabase. Security and systems · Responsible disclosure · Networking · Git](assets/skills.svg?v=edu1)](https://nirmalya-portfolio.vercel.app/#skills)
 
 <details>
-<summary>About me · text version</summary>
+<summary>Education and skills · text version</summary>
 
-I’m **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT University**. I’m open to internships, research and collaborations in software engineering, AI/ML and cybersecurity.
+- 2025 – 2029 · KIIT University · Bhubaneswar · B.Tech in Computer Science and Engineering · Year 2 · Semester 4
+- 2023 – 2025 · Beachwood School · CBSE Class XII · Mathematics and Computer Science
+- 2012 – 2023 · St. Xavier’s School · ICSE Class X · 95%
+
+- **Programming** · Python · C++ · C · Java · Kotlin · TypeScript
+- **AI and machine learning** · PyTorch · XGBoost · SHAP · Data analysis
+- **Web and mobile** · React · Next.js · FastAPI · Jetpack Compose
+- **Cloud and databases** · AWS Lambda · DynamoDB · MongoDB · Supabase
+- **Security and systems** · Responsible disclosure · Networking · Git
 
 </details>
+
+## Experience and recognition
+
+[![Oasis Infobyte · DEC 2025 – JAN 2026. I built responsive interfaces as a web development intern and received Star Performer recognition.](assets/milestone-0.svg?v=edu1)](https://nirmalya-portfolio.vercel.app/#internships)
+
+[![NASA · JUNE 2026. NASA recognized my responsible security reporting with a letter from the Office of the Chief Information Officer.](assets/milestone-1.svg?v=edu1)](https://nirmalya-portfolio.vercel.app/achievements#recognition)
+
+<!-- profile:end -->
 
 ## Developer activity
 
@@ -65,78 +88,7 @@ I’m **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KII
   <a href="https://nirmalya-portfolio.vercel.app/projects/vitalis"><img src="assets/vitalis-wellness.webp" width="32%" alt="Vitalis workforce wellness case study"></a>
 </p>
 
-<!-- project cards -->
-
-[![PRANSETU · Offline emergency response. I designed the delivery states for an SOS. The app distinguishes a local save, server receipt and operator acknowledgment. Kotlin · Jetpack Compose · Room · Supabase](assets/work-0.svg)](https://nirmalya-portfolio.vercel.app/projects/pransetu#request-flow)
-
-**[PRANSETU source](https://github.com/nirmalya-ghosh/PRANSETU)** · [My architecture PR](https://github.com/nirmalya-ghosh/PRANSETU/pull/1) · [Simulate a network outage ↗](https://nirmalya-portfolio.vercel.app/projects/pransetu#request-flow)
-
-[![StructureX · Echelon 2026 winner. I helped Team Decoders build a dashboard showing how four signals from three models contribute to one bridge risk score. Python · FastAPI · PyTorch · XGBoost](assets/work-1.svg)](https://nirmalya-portfolio.vercel.app/projects/structure-x#walkthrough)
-
-**[StructureX source](https://github.com/nirmalya-ghosh/StructureX)** · [Explore the risk dashboard ↗](https://nirmalya-portfolio.vercel.app/projects/structure-x#walkthrough)
-
-[![Vitalis · Workforce wellness. I built a check-in prototype with a camera preview and a timeline. The demo simulates wellness readings independently of the video. React · FastAPI · MongoDB](assets/work-2.svg)](https://nirmalya-portfolio.vercel.app/projects/vitalis)
-
-**[Vitalis source](https://github.com/nirmalya-ghosh/vitalis)** · [Walk through a check-in ↗](https://nirmalya-portfolio.vercel.app/projects/vitalis)
-
-## Engineering notes
-
-[![AWS GLITCH · How can two reviewers avoid spending the same funds?](assets/note-0.svg)](https://nirmalya-portfolio.vercel.app/writing#budget)
-
-[![ASTRA-X · Why did precision change when recall stayed the same?](assets/note-1.svg)](https://nirmalya-portfolio.vercel.app/writing#sky)
-
-[![Sentinel Swarm · When should an analyst approve an AI recommendation?](assets/note-2.svg)](https://nirmalya-portfolio.vercel.app/projects/sentinel-swarm)
-
-[![AadhaarInsight Pro · How well did the forecast work across 36 regions?](assets/note-3.svg)](https://nirmalya-portfolio.vercel.app/projects/aadhaarinsight-pro)
-
-**Source code** · [AWS GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH) · [ASTRA-X](https://github.com/nirmalya-ghosh/ASTRA-X) · [Sentinel Swarm](https://github.com/nirmalya-ghosh/sentinel-swarm) · [AadhaarInsight Pro](https://github.com/nirmalya-ghosh/UIDAI_DATA_HACKATHON_2026_NIRMALYAGHOSH)
-
 [All projects](https://nirmalya-portfolio.vercel.app/projects) · [Engineering journal](https://nirmalya-portfolio.vercel.app/writing) · [Research](https://nirmalya-portfolio.vercel.app/research)
-
-## Experience and recognition
-
-[![Oasis Infobyte · DEC 2025 – JAN 2026. I built responsive interfaces as a web development intern and received Star Performer recognition.](assets/milestone-0.svg)](https://nirmalya-portfolio.vercel.app/#internships)
-
-[![NASA · JUNE 2026. NASA recognized my responsible security reporting with a letter from the Office of the Chief Information Officer.](assets/milestone-1.svg)](https://nirmalya-portfolio.vercel.app/achievements#recognition)
-
-<details>
-<summary>Read the projects, notes and experience as text</summary>
-
-### [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) · Offline emergency response
-
-I [designed the SOS delivery states](https://github.com/nirmalya-ghosh/PRANSETU/pull/1) so people can distinguish a request saved on their phone from one received by a server or acknowledged by an operator. Retries keep the same request ID.
-
-**Kotlin · Jetpack Compose · Room · Supabase**  |  [Simulate a network outage ↗](https://nirmalya-portfolio.vercel.app/projects/pransetu#request-flow)
-
-### [StructureX](https://github.com/nirmalya-ghosh/StructureX) · Echelon 2026 winner
-
-With Team Decoders, I helped build a dashboard that combines three models into one infrastructure risk score. Engineers can change the simulated bridge conditions and see how much each of four signals contributes.
-
-**Python · FastAPI · PyTorch · XGBoost**  |  [Explore the risk dashboard ↗](https://nirmalya-portfolio.vercel.app/projects/structure-x#walkthrough)
-
-### [Vitalis](https://github.com/nirmalya-ghosh/vitalis) · Workforce wellness
-
-I built the check-in and dashboard prototype. A React interface pairs a camera preview with a rolling timeline and sends numerical summaries to a Python API. The demo simulates wellness readings independently of the camera feed.
-
-**React · FastAPI · MongoDB**  |  [Walk through a check-in ↗](https://nirmalya-portfolio.vercel.app/projects/vitalis)
-
-### Engineering notes
-
-| Question | Project |
-| :--- | :--- |
-| [How do two reviewers avoid overspending the same budget?](https://nirmalya-portfolio.vercel.app/writing#budget) | [AWS GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH) |
-| [Why did two test fields yield the same recall but different precision?](https://nirmalya-portfolio.vercel.app/writing#sky) | [ASTRA-X](https://github.com/nirmalya-ghosh/ASTRA-X) |
-| [Where should a security analyst approve an AI recommendation?](https://nirmalya-portfolio.vercel.app/projects/sentinel-swarm) | [Sentinel Swarm](https://github.com/nirmalya-ghosh/sentinel-swarm) |
-| [How well did enrollment trends predict demand across 36 regions?](https://nirmalya-portfolio.vercel.app/projects/aadhaarinsight-pro) | [AadhaarInsight Pro](https://github.com/nirmalya-ghosh/UIDAI_DATA_HACKATHON_2026_NIRMALYAGHOSH) |
-
-[All projects](https://nirmalya-portfolio.vercel.app/projects) · [Engineering journal](https://nirmalya-portfolio.vercel.app/writing) · [Research](https://nirmalya-portfolio.vercel.app/research)
-
-### Experience and recognition
-
-- **Oasis Infobyte** · Web development intern, December 2025 – January 2026. Built responsive interfaces and received [Star Performer recognition](https://nirmalya-portfolio.vercel.app/#internships).
-- **NASA** · Received a [letter of recognition](https://nirmalya-portfolio.vercel.app/achievements#recognition) in June 2026 for responsible security reporting.
-
-</details>
 
 ## Contribution animation
 
@@ -148,5 +100,3 @@ I built the check-in and dashboard prototype. A React interface pairs a camera p
 ---
 
 **Have a project or opportunity in mind?** [Email me](mailto:nirmalyaghosh2127@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/nirmalya-ghosh-422569377/).
-
-<p align="center"><a href="https://nirmalya-portfolio.vercel.app/#contact"><img src="assets/signature.svg" width="390" alt="Nirmalya Ghosh — get in touch"></a></p>

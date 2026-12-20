@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="344" viewBox="0 0 720 344" color="#60e7ed">
+<title>2025 – 2029 · KIIT University · Bhubaneswar · B.Tech in Computer Science and Engineering · Year 2 · Semester 4. 2023 – 2025 · Beachwood School · CBSE Class XII · Mathematics and Computer Science. 2012 – 2023 · St. Xavier’s School · ICSE Class X · 95%</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.enter{animation:enter .7s ease-out backwards}
+.arrow{animation:nudge 4.2s ease-in-out infinite}
+.runner{animation:slide 7s linear infinite}
+.beacon{transform-origin:center;transform-box:fill-box;animation:beacon 2.5s ease-out infinite}
+.focus{animation:focus 9s ease-in-out infinite}
+@keyframes enter{from{opacity:.25;transform:translateY(8px)}}
+@keyframes nudge{0%,60%,100%{transform:translate(0)}75%{transform:translate(4px,-4px)}}
+@keyframes slide{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes beacon{from{transform:scale(.5);opacity:1}to{transform:scale(2);opacity:0}}
+@keyframes focus{0%,25%{fill:#60e7ed}40%,95%{fill:white}}
+}</style>
+<defs><linearGradient id="base" x2="1" y2=".4"><stop stop-color="#091b38"/><stop offset="1" stop-color="#102b50"/></linearGradient></defs>
+<rect width="720" height="344" rx="16" fill="url(#base)"/>
+<path d="M22 1H698" class="runner" stroke="currentColor" stroke-width="2" pathLength="1" stroke-dasharray=".13 .87"/>
+
+<path d="M54 268V51" stroke="#355784" stroke-width="3"/>
+<path class="runner" d="M54 268V51" stroke="#60e7ed" stroke-width="4" pathLength="1" stroke-dasharray=".26 .74"/>
+<circle cx="54" cy="51" r="8" fill="#60e7ed"/>
+ <circle class="beacon" cx="54" cy="51" r="11" stroke="#60e7ed" fill="none" style="animation-delay:-0s"/>
+ <text x="86" y="58" font-size="19" font-weight="700" fill="#60e7ed" class="enter" style="animation-delay:0ms">2025 – 2029</text>
+ <text x="241" y="58" font-size="26" font-weight="700" fill="white" class="enter" style="animation-delay:0ms">KIIT University · Bhubaneswar</text>
+ <text x="86" y="94" font-size="22" font-weight="400" fill="#dceaff" class="enter" style="animation-delay:110ms">B.Tech in Computer Science and Engineering</text>
+ <text x="86" y="126" font-size="20" font-weight="600" fill="#60e7ed" class="enter" style="animation-delay:230ms">Year 2 · Semester 4</text>
+<circle cx="54" cy="169" r="8" fill="#91bbff"/>
+ <circle class="beacon" cx="54" cy="169" r="11" stroke="#91bbff" fill="none" style="animation-delay:-0.8s"/>
+ <text x="86" y="176" font-size="19" font-weight="700" fill="#91bbff" class="enter" style="animation-delay:180ms">2023 – 2025</text>
+ <text x="241" y="176" font-size="26" font-weight="700" fill="white" class="enter" style="animation-delay:180ms">Beachwood School</text>
+ <text x="86" y="212" font-size="22" font-weight="400" fill="#dceaff" class="enter" style="animation-delay:290ms">CBSE Class XII · Mathematics and Computer Science</text>
+
+<circle cx="54" cy="267" r="8" fill="#ffd082"/>
+ <circle class="beacon" cx="54" cy="267" r="11" stroke="#ffd082" fill="none" style="animation-delay:-1.6s"/>
+ <text x="86" y="274" font-size="19" font-weight="700" fill="#ffd082" class="enter" style="animation-delay:360ms">2012 – 2023</text>
+ <text x="241" y="274" font-size="26" font-weight="700" fill="white" class="enter" style="animation-delay:360ms">St. Xavier’s School</text>
+ <text x="86" y="310" font-size="22" font-weight="400" fill="#dceaff" class="enter" style="animation-delay:470ms">ICSE Class X · 95%</text>
+
+</svg>
