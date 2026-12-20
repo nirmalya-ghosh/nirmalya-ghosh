@@ -9,13 +9,30 @@ const xml=s=>String(s).replaceAll("&","&amp;").replaceAll("<","&lt;").replaceAll
 const fmt=n=>Number(n).toLocaleString("en-US");
 const palette=["#50e1dc","#74aaff","#c5a2ff","#ffbf77","#fb8fa5"];
 const text=(x,y,s,size=18,color="#e6f1ff",weight=500)=>`<text x="${x}" y="${y}" fill="${color}" font-size="${size}" font-weight="${weight}">${xml(s)}</text>`;
-const rect=(x,y,w,h,c,r=5)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`;
+const rect=(x,y,w,h,c,r=5)=>`<rect ${(h===12&&c!=="#1c3458")||h===18?'class="fill" ':""}x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${c}"/>`;
 function panel(title,subtitle,body){
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" width="900" height="300" role="img">
 <title>${xml(title+" · "+subtitle)}</title>
-<style>text{font-family:Segoe UI,Arial,sans-serif}.bar{transform-box:fill-box;transform-origin:bottom;animation:rise .85s ease-out both}@keyframes rise{from{transform:scaleY(.05)}to{transform:scaleY(1)}}@media(prefers-reduced-motion:reduce){.bar{animation:none}}</style>
+<style>
+text{font-family:Segoe UI,Arial,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.bar,.fill,.spark{transform-box:fill-box;transform-origin:bottom}
+.bar{animation:rise .9s ease-out both}
+.fill{transform-origin:left;animation:grow 1.1s ease-out both}
+.spark{transform-origin:center;animation:breathe 2.8s ease-in-out infinite}
+.beam{animation:scan 8s ease-in-out infinite}
+@keyframes rise{from{transform:scaleY(.05)}}
+@keyframes grow{from{transform:scaleX(.03)}}
+@keyframes breathe{50%{opacity:.3;transform:scale(.7)}}
+@keyframes scan{0%{transform:translateX(-200px)}70%,100%{transform:translateX(910px)}}
+}
+</style>
+<defs><linearGradient id="shine"><stop stop-color="#50e1dc" stop-opacity="0"/><stop offset="1" stop-color="#50e1dc"/></linearGradient></defs>
 ${rect(0,0,900,300,"#091b38",20)}
 ${text(30,39,title,22,palette[0],700)}${text(557,38,subtitle,16,"#adc6eb")}
+<path stroke="#274668" d="M30 137H870"/>
+<rect class="beam" y="136" x="0" width="160" height="2" fill="url(#shine)"/>
+<circle class="spark" cx="854" cy="32" r="6" fill="#50e1dc"/>
 ${body}
 </svg>\n`;
 }
@@ -57,7 +74,7 @@ async function github(){
  svg+=text(30,162,"Daily contributions · 14 days",18,"white",600)+text(511,162,"Primary language · public repos",18,"white",600);
  daily.forEach((n,i)=>{
    const h=67*n/Math.max(1,...daily),x=31+i*32;
-   svg+=text(x,258-h,fmt(n),13,"#caddfa",600)+`<g class="bar">${rect(x,267-h,25,Math.max(1,h),i===13?palette[0]:"#477fee",3)}</g>`;
+   svg+=text(x,258-h,fmt(n),13,"#caddfa",600)+`<g class="bar" style="animation-delay:${i*45}ms">${rect(x,267-h,25,Math.max(1,h),i===13?palette[0]:"#477fee",3)}</g>`;
  });
  svg+=text(30,288,days.at(-14).date,13,"#adc6eb")+text(392,288,days.at(-1).date,13,"#adc6eb");
  top.forEach(([name,n],i)=>{

@@ -22,7 +22,7 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 [![GitHub activity: 172 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-20 07:12 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-20 07:17 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
@@ -39,7 +39,7 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 [![LeetCode: 488 solved — 138 easy, 272 medium, 78 hard. Contest rating 1737](assets/leetcode.svg)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2026-12-20 07:12 UTC</summary>
+<summary>Recent accepted problems · 2026-12-20 07:17 UTC</summary>
 
 - [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) · 2026-12-11
 - [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · 2026-08-03
@@ -57,6 +57,8 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
   <a href="https://nirmalya-portfolio.vercel.app/projects/structure-x"><img src="assets/structure-x-bridge.webp" width="32%" alt="StructureX infrastructure risk case study"></a>
   <a href="https://nirmalya-portfolio.vercel.app/projects/vitalis"><img src="assets/vitalis-wellness.webp" width="32%" alt="Vitalis workforce wellness case study"></a>
 </p>
+
+![Animated illustrations of the three project workflows](assets/projects.svg)
 
 ### [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) · Offline emergency response
 
@@ -92,16 +94,15 @@ I built the check-in and dashboard prototype. A React interface pairs a camera p
 - **Oasis Infobyte** · Web development intern, December 2025 – January 2026. Built responsive interfaces and received [Star Performer recognition](https://nirmalya-portfolio.vercel.app/#internships).
 - **NASA** · Received a [letter of recognition](https://nirmalya-portfolio.vercel.app/achievements#recognition) in June 2026 for responsible security reporting.
 
-<details>
-<summary><strong>GitHub contribution activity</strong></summary>
+## Contribution animation
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution calendar for Nirmalya Ghosh" width="100%">
 </picture>
 
-</details>
-
 ---
 
 **Have a project or opportunity in mind?** [Email me](mailto:nirmalyaghosh2127@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/nirmalya-ghosh-422569377/).
+
+<p align="center"><a href="https://nirmalya-portfolio.vercel.app/#contact"><img src="assets/signature.svg" width="390" alt="Nirmalya Ghosh — get in touch"></a></p>

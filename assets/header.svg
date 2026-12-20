@@ -2,11 +2,19 @@
   <title id="title">Nirmalya Ghosh · Computer Science at KIIT University</title>
   <style>
     @media (prefers-reduced-motion: no-preference) {
+      .pulse {stroke-dasharray: .055 .945; animation:run 5s linear infinite}
+      @keyframes run {to{stroke-dashoffset:-1}}
+      .cursor {animation:blink 1.35s steps(2,end) infinite,track 2.8s steps(48,end) both}
+      @keyframes track {from{transform:translateX(-609px)}}
+      @keyframes blink {50% {opacity:0}}
+      .role {animation:type 2.8s steps(48,end) both}
+      @keyframes type {from{width:0}to{width:610px}}
       .wave {animation:float 9s ease-in-out infinite alternate}
       @keyframes float {from{transform:translateY(-5px)} to{transform:translateY(9px)}}
     }
   </style>
-  <defs>
+  <defs><clipPath id="right"><rect x="715" width="485" height="280"/></clipPath>
+    <clipPath id="type"><rect class="role" x="50" y="181" width="630" height="54"/></clipPath>
     <linearGradient id="bg" x2="1" y2=".25">
       <stop stop-color="#06142f"/><stop offset=".6" stop-color="#0b2354"/><stop offset="1" stop-color="#123a84"/>
     </linearGradient>
@@ -47,11 +55,16 @@
     <path d="M400 242 C655 203 694 318 886 234 S1060 30 1280 119" opacity="0.90"/>
     <path d="M400 239 C655 199 694 329 886 238 S1060 17 1280 123" opacity="0.92"/>
     <path d="M400 236 C655 195 694 340 886 242 S1060 4 1280 127" opacity="0.94"/>
+    <g clip-path="url(#right)" stroke="#b9fbff" stroke-width="3" stroke-linecap="round">
+      <path class="pulse" pathLength="1" d="M400 320 C655 307 694 32 886 130 S1060 368 1280 15"/>
+      <path class="pulse" style="animation-delay:-2s" pathLength="1" d="M400 236 C655 195 694 340 886 242 S1060 4 1280 127"/>
+    </g>
   </g>
   <g font-family="Segoe UI,Arial,sans-serif">
     <path d="M56 59h45" stroke="#58e4eb" stroke-width="5"/>
     <text x="119" y="66" fill="#9aebff" font-size="20" letter-spacing="3" font-weight="600">KIIT UNIVERSITY   /   COMPUTER SCIENCE</text>
     <text x="51" y="161" font-size="85" fill="white" letter-spacing="-3" font-weight="700">Nirmalya Ghosh</text>
-    <text x="56" y="218" font-size="28" fill="#cee3ff">Software engineering  ·  AI/ML  ·  Cybersecurity</text>
+    <text textLength="600" lengthAdjust="spacingAndGlyphs" clip-path="url(#type)" x="56" y="218" font-size="28" fill="#cee3ff">Software engineering  ·  AI/ML  ·  Cybersecurity</text>
+    <rect class="cursor" x="665" y="193" width="3" height="30" fill="#58e4eb"/>
   </g>
 </svg>

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 136" width="620" height="136">
+<title>Nirmalya Ghosh</title>
+<style>
+path{stroke:#327ce7}
+@media(prefers-color-scheme:dark){path{stroke:#7ddaff}}
+@media(prefers-reduced-motion:no-preference){
+path{stroke-dasharray:1 2;animation-duration:10s;animation-iteration-count:infinite;animation-timing-function:linear}
+@keyframes p0{0%,0.1%{stroke-dashoffset:1;opacity:0}0.4%{opacity:1}1.55%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p179{0%,1.8900000000000001%{stroke-dashoffset:1;opacity:0}2.19%{opacity:1}4.04%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p436{0%,4.46%{stroke-dashoffset:1;opacity:0}4.760000000000001%{opacity:1}8.66%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p877{0%,8.879999999999999%{stroke-dashoffset:1;opacity:0}9.18%{opacity:1}11.88%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1198{0%,12.08%{stroke-dashoffset:1;opacity:0}12.38%{opacity:1}14.43%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1443{0%,14.53%{stroke-dashoffset:1;opacity:0}14.83%{opacity:1}15.93%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1673{0%,16.830000000000002%{stroke-dashoffset:1;opacity:0}17.13%{opacity:1}17.28%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p1873{0%,18.830000000000002%{stroke-dashoffset:1;opacity:0}19.13%{opacity:1}22.63%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2285{0%,22.950000000000003%{stroke-dashoffset:1;opacity:0}23.25%{opacity:1}25.25%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2525{0%,25.35%{stroke-dashoffset:1;opacity:0}25.65%{opacity:1}26.9%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2698{0%,27.080000000000002%{stroke-dashoffset:1;opacity:0}27.38%{opacity:1}28.48%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+@keyframes p2860{0%,28.700000000000003%{stroke-dashoffset:1;opacity:0}29%{opacity:1}31.45%,93%{stroke-dashoffset:0;opacity:1}100%{stroke-dashoffset:0;opacity:0}}
+}
+</style>
+<g fill="none" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round">
+<path d="M15 91 Q29 119 53 62 Q63 35 66 31 Q57 46 44 47" pathLength="1" style="animation-name:p0"/>
+<path d="M65 31 C62 66 72 99 88 89 Q109 72 103 27 Q110 40 117 43" pathLength="1" style="animation-name:p179"/>
+<path d="M108 80 L122 62 C96 110 135 81 148 47 L136 59 L159 58 Q123 112 169 64 L156 90 Q208 33 178 81 Q215 45 198 75 Q193 102 223 68" pathLength="1" style="animation-name:p436"/>
+<path d="M248 62 Q237 48 214 76 Q207 100 246 63 Q225 113 276 57 Q307 18 282 31 Q235 116 281 74" pathLength="1" style="animation-name:p877"/>
+<path d="M291 64 Q286 53 277 77 Q273 103 311 55 Q279 140 267 119 Q262 108 319 76" pathLength="1" style="animation-name:p1198"/>
+<path d="M348 62 Q335 47 314 76 Q307 100 346 63 Q326 109 363 70" pathLength="1" style="animation-name:p1443"/>
+<path d="M125 53 L133 43" pathLength="1" style="animation-name:p1673"/>
+<path d="M442 39 C444 10 365 41 380 78 Q402 101 448 52 L441 59 C418 152 349 129 433 82 L448 80" pathLength="1" style="animation-name:p1873"/>
+<path d="M449 78 Q508 22 486 29 Q471 32 451 90 Q497 35 475 77 Q474 100 502 64" pathLength="1" style="animation-name:p2285"/>
+<path d="M516 63 C503 45 481 96 503 85 Q516 75 514 61 Q529 75 541 52" pathLength="1" style="animation-name:p2525"/>
+<path d="M551 62 Q565 41 533 60 Q526 67 541 75 Q547 84 522 92 L530 82" pathLength="1" style="animation-name:p2698"/>
+<path d="M549 78 Q606 22 586 29 Q573 30 550 90 Q595 35 574 77 Q571 101 599 69" pathLength="1" style="animation-name:p2860"/>
+</g></svg>
