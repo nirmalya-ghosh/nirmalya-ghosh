@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="231" viewBox="0 0 720 231" color="#60e7ed">
+<title>PRANSETU · Offline emergency response. I designed the delivery states for an SOS. The app distinguishes a local save, server receipt and operator acknowledgment. Kotlin · Jetpack Compose · Room · Supabase</title>
+<style>text{font-family:Arial,Helvetica,sans-serif}
+@media(prefers-reduced-motion:no-preference){
+.enter{animation:enter .7s ease-out backwards}
+.arrow{animation:nudge 4.2s ease-in-out infinite}
+.runner{animation:slide 7s linear infinite}
+.beacon{transform-origin:center;transform-box:fill-box;animation:beacon 2.5s ease-out infinite}
+.focus{animation:focus 9s ease-in-out infinite}
+@keyframes enter{from{opacity:.25;transform:translateY(8px)}}
+@keyframes nudge{0%,60%,100%{transform:translate(0)}75%{transform:translate(4px,-4px)}}
+@keyframes slide{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes beacon{from{transform:scale(.5);opacity:1}to{transform:scale(2);opacity:0}}
+@keyframes focus{0%,25%{fill:#60e7ed}40%,95%{fill:white}}
+}@media(prefers-reduced-motion:no-preference){
+.ripple{transform-box:fill-box;transform-origin:center;animation:ring 3s ease-out infinite}
+.packet{animation:send 3s ease-in-out infinite}
+.trace{animation:send 4s linear infinite}
+.scan{animation:scan 2.7s ease-in-out infinite alternate}
+@keyframes send{from{stroke-dashoffset:.22}to{stroke-dashoffset:-.95}}
+@keyframes ring{from{transform:scale(.25);opacity:1}to{transform:scale(1.55);opacity:0}}
+@keyframes scan{from{transform:translateY(-29px)}to{transform:translateY(29px)}}
+}
+</style>
+<defs><linearGradient id="base" x2="1" y2=".4"><stop stop-color="#091b38"/><stop offset="1" stop-color="#102b50"/></linearGradient></defs>
+<rect width="720" height="231" rx="16" fill="url(#base)"/>
+<path d="M22 1H698" class="runner" stroke="currentColor" stroke-width="2" pathLength="1" stroke-dasharray=".13 .87"/>
+<text x="28" y="37" font-size="18" font-weight="700" fill="#60e7ed" class="enter" style="animation-delay:0ms">01   /   OFFLINE EMERGENCY RESPONSE</text>
+<text x="27" y="85" font-size="39" font-weight="700" fill="white" class="enter" style="animation-delay:120ms">PRANSETU</text>
+<g transform="translate(439 8) scale(.79)" stroke-linecap="round" stroke-linejoin="round" fill="none"><g transform="translate(0 0)"><g stroke="#5be9ec" stroke-width="2">
+<path d="M51 86H277" opacity=".35" stroke-dasharray="4 6"/>
+<path d="M55 86Q109 5 161 86Q215 5 267 86" opacity=".5"/>
+<path class="packet" d="M55 86Q109 5 161 86Q215 5 267 86" pathLength="1" stroke-dasharray=".09 .91" stroke-width="5"/>
+<circle cx="55" cy="86" r="17" class="ripple"/>
+<circle cx="161" cy="86" r="17" class="ripple" style="animation-delay:-1.5s"/>
+<circle cx="267" cy="86" r="17" class="ripple" style="animation-delay:-.4s"/>
+<g fill="#5be9ec"><circle cx="55" cy="86" r="5"/><circle cx="161" cy="86" r="5"/><circle cx="267" cy="86" r="5"/></g>
+</g></g></g>
+<text x="28" y="128" font-size="22" font-weight="400" fill="#e1efff" class="enter" style="animation-delay:220ms">I designed the delivery states for an SOS. The app distinguishes</text>
+<text x="28" y="158" font-size="22" font-weight="400" fill="#e1efff" class="enter" style="animation-delay:320ms">a local save, server receipt and operator acknowledgment.</text>
+<text x="28" y="206" font-size="20" font-weight="600" fill="#60e7ed" class="enter" style="animation-delay:420ms">Kotlin · Jetpack Compose · Room · Supabase</text>
+<g transform="translate(0 160)"><path class="arrow" d="M666 47l19-19m-16 0h16v16" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></g>
+</svg>
