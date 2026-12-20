@@ -1,396 +1,72 @@
-<!-- GitHub profile README: dynamic SVG widgets, badges, and generated assets only. -->
+<p align="center">
+  <a href="https://nirmalya-portfolio.vercel.app/"><img src="assets/header.svg" width="100%" alt="Nirmalya Ghosh — Computer Science at KIIT University | Software engineering, AI/ML and cybersecurity"></a>
+</p>
 
-<div align="center">
+<p align="center">
+  <strong><a href="https://nirmalya-portfolio.vercel.app/">Portfolio</a></strong> &nbsp;·&nbsp;
+  <a href="https://nirmalya-portfolio.vercel.app/recruiter">Recruiter overview</a> &nbsp;·&nbsp;
+  <a href="https://nirmalya-portfolio.vercel.app/resume/download">Résumé (PDF)</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/nirmalya-ghosh-422569377/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:nirmalyaghosh2127@gmail.com">Email</a>
+</p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123456,100:7C3AED&height=230&section=header&text=Nirmalya%20Ghosh&fontSize=58&fontColor=FFFFFF&fontAlignY=34&desc=Aspiring%20AI%2FML%20Engineer%20%E2%80%A2%20Full%20Stack%20Developer%20%E2%80%A2%20KIIT%202029&descSize=18&descAlignY=57&descColor=A7F3D0&animation=fadeIn" width="100%" alt="Animated profile header"/>
+I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT University**. I like working on questions that matter to the person using the software. Did my SOS reach a responder? Why did the bridge risk score change? What can a dashboard actually tell me?
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&duration=2600&pause=800&color=58A6FF&center=true&vCenter=true&width=780&height=58&lines=Building+AI+systems+with+real-world+impact;430+LeetCode+problems+solved+across+all+levels;Top+350+-+Apple+Swift+Student+Challenge+2026;NASA+Space+Apps+Galactic+Problem+Solver;Full-stack+engineering+%2B+machine+learning" width="100%" alt="Animated intro typing"/>
+**Open to internships, research and engineering collaborations.** I'm especially interested in software engineering, AI/ML and cybersecurity.
 
-<br/>
+## Selected work
 
-<a href="https://leetcode.com/u/nirmalya2127/">
-  <img src="https://img.shields.io/badge/LeetCode-430%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode solved count"/>
-</a>
-<a href="https://nirmalyaghosh.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-Live-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
-</a>
+<p align="center">
+  <a href="https://nirmalya-portfolio.vercel.app/projects/pransetu"><img src="assets/pransetu-flood-response.webp" width="32%" alt="PRANSETU emergency response case study"></a>
+  <a href="https://nirmalya-portfolio.vercel.app/projects/structure-x"><img src="assets/structure-x-bridge.webp" width="32%" alt="StructureX infrastructure risk case study"></a>
+  <a href="https://nirmalya-portfolio.vercel.app/projects/vitalis"><img src="assets/vitalis-wellness.webp" width="32%" alt="Vitalis workforce wellness case study"></a>
+</p>
 
-</div>
+### [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) · Offline emergency response
 
----
+I [designed the SOS delivery states](https://github.com/nirmalya-ghosh/PRANSETU/pull/1) so people can distinguish a request saved on their phone from one received by a server or acknowledged by an operator. Retries keep the same request ID.
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7C3AED,50:58A6FF,100:10B981&height=2&section=header&animation=twinkling" width="100%" alt="Animated divider"/>
+**Kotlin · Jetpack Compose · Room · Supabase**  |  [Simulate a network outage ↗](https://nirmalya-portfolio.vercel.app/projects/pransetu#request-flow)
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="Waving hand"/> About Me
+### [StructureX](https://github.com/nirmalya-ghosh/StructureX) · Echelon 2026 winner
 
-<div align="center">
+With Team Decoders, I helped build a dashboard that combines three models into one infrastructure risk score. Engineers can change the simulated bridge conditions and see how much each of four signals contributes.
 
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=22&duration=2400&pause=700&color=A7F3D0&center=true&vCenter=true&width=900&lines=AI%2FML+Engineer+in+progress+with+full-stack+shipping+habits;I+build+data-heavy+products%2C+ML+workflows%2C+and+clean+interfaces;Recruiter+snapshot%3A+DSA+%2B+ML+%2B+projects+%2B+execution" width="100%" alt="About me animated typing"/>
+**Python · FastAPI · PyTorch · XGBoost**  |  [Explore the risk dashboard ↗](https://nirmalya-portfolio.vercel.app/projects/structure-x#walkthrough)
 
-<br/>
+### [Vitalis](https://github.com/nirmalya-ghosh/vitalis) · Workforce wellness
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="55%" alt="Developer coding animation"/>
+I built the check-in and dashboard prototype. A React interface pairs a camera preview with a rolling timeline and sends numerical summaries to a Python API. The demo simulates wellness readings independently of the camera feed.
 
-<br/><br/>
+**React · FastAPI · MongoDB**  |  [Walk through a check-in ↗](https://nirmalya-portfolio.vercel.app/projects/vitalis)
 
-**Core Snapshot**
+## Engineering notes
 
-<img src="https://img.shields.io/badge/Identity-Aspiring%20AI%2FML%20Software%20Engineer-7C3AED?style=for-the-badge&logo=openai&logoColor=white" alt="Identity"/>
-<br/>
-<img src="https://img.shields.io/badge/KIIT%20CSE-SGPA%209.45%20%2F%2010.0-58A6FF?style=for-the-badge&logo=googleclassroom&logoColor=white" alt="KIIT SGPA"/>
-<br/>
-<img src="https://img.shields.io/badge/Base-Bhubaneswar%2C%20India-F97316?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
-<img src="https://img.shields.io/badge/Goal-Production%20AI%2FML%20Engineering-10B981?style=for-the-badge&logo=target&logoColor=white" alt="Goal"/>
+| Question | Project |
+| :--- | :--- |
+| [How do two reviewers avoid overspending the same budget?](https://nirmalya-portfolio.vercel.app/writing#budget) | [AWS GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH) |
+| [Why did two test fields yield the same recall but different precision?](https://nirmalya-portfolio.vercel.app/writing#sky) | [ASTRA-X](https://github.com/nirmalya-ghosh/ASTRA-X) |
+| [Where should a security analyst approve an AI recommendation?](https://nirmalya-portfolio.vercel.app/projects/sentinel-swarm) | [Sentinel Swarm](https://github.com/nirmalya-ghosh/sentinel-swarm) |
+| [How well did enrollment trends predict demand across 36 regions?](https://nirmalya-portfolio.vercel.app/projects/aadhaarinsight-pro) | [AadhaarInsight Pro](https://github.com/nirmalya-ghosh/UIDAI_DATA_HACKATHON_2026_NIRMALYAGHOSH) |
 
-<br/><br/>
+[All projects](https://nirmalya-portfolio.vercel.app/projects) · [Engineering journal](https://nirmalya-portfolio.vercel.app/writing) · [Research](https://nirmalya-portfolio.vercel.app/research)
 
-**Proof Points**
+## Experience and recognition
 
-<img src="https://img.shields.io/badge/Apple%20Swift%20Student%20Challenge-Top%20350-111111?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Swift Student Challenge"/>
-<br/>
-<img src="https://img.shields.io/badge/NASA%20Space%20Apps-Galactic%20Problem%20Solver-0B3D91?style=for-the-badge&logo=nasa&logoColor=white" alt="NASA"/>
-<br/>
-<img src="https://img.shields.io/badge/Aadhaar%20Analytics-5M%2B%20Records-58A6FF?style=for-the-badge&logo=databricks&logoColor=white" alt="Aadhaar analytics"/>
-<img src="https://img.shields.io/badge/ASTRA--CARE-AI%20Health%20Monitoring-A78BFA?style=for-the-badge&logo=opencv&logoColor=white" alt="ASTRA-CARE"/>
+- **Oasis Infobyte** · Web development intern, December 2025 – January 2026. Built responsive interfaces and received [Star Performer recognition](https://nirmalya-portfolio.vercel.app/#internships).
+- **NASA** · Received a [letter of recognition](https://nirmalya-portfolio.vercel.app/achievements#recognition) in June 2026 for responsible security reporting.
+- **LeetCode Knight** · [Contest history and solutions](https://leetcode.com/u/nirmalya2127/).
 
-</div>
-
-> I am building toward AI/ML engineering roles with a blend of DSA depth, applied machine learning, and full-stack product sense. My best work sits where measurable engineering, human-centered interfaces, and real-world data meet.
-
----
-
-## <img src="https://media.giphy.com/media/W5eoZHPpUx9sapR0eu/giphy.gif" width="28" alt="Stats animation"/> GitHub Signal
-
-<div align="center">
-
-<a href="https://github.com/nirmalya-ghosh">
-  <img src="https://komarev.com/ghpvc/?username=nirmalya-ghosh&style=for-the-badge&label=Profile%20Views&color=7C3AED" alt="Profile views"/>
-</a>
-<a href="https://github.com/nirmalya-ghosh?tab=followers">
-  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=Followers&query=%24.followers&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnirmalya-ghosh&color=238636" alt="GitHub followers"/>
-</a>
-<a href="https://github.com/nirmalya-ghosh?tab=following">
-  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=Following&query=%24.following&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnirmalya-ghosh&color=0EA5E9" alt="GitHub following"/>
-</a>
-<a href="https://github.com/nirmalya-ghosh?tab=repositories">
-  <img src="https://img.shields.io/badge/dynamic/json?style=for-the-badge&logo=github&logoColor=white&label=Public%20Repos&query=%24.public_repos&url=https%3A%2F%2Fapi.github.com%2Fusers%2Fnirmalya-ghosh&color=F97316" alt="Public repositories"/>
-</a>
-<a href="https://github.com/nirmalya-ghosh?tab=repositories">
-  <img src="https://img.shields.io/github/stars/nirmalya-ghosh?affiliations=OWNER%2CCOLLABORATOR&style=for-the-badge&logo=github&logoColor=white&label=Stars&color=FACC15" alt="GitHub stars"/>
-</a>
-
-<br/><br/>
-
-<img src="https://github-readme-stats-salesp07.vercel.app/api?username=nirmalya-ghosh&count_private=true&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&custom_title=Nirmalya%27s%20GitHub%20Overview" width="100%" alt="GitHub stats"/>
-
-<br/><br/>
-
-<img src="https://github-readme-stats-salesp07.vercel.app/api/top-langs/?username=nirmalya-ghosh&hide_border=true&layout=compact&langs_count=8&theme=tokyonight&custom_title=Most%20Used%20Languages" width="100%" alt="Top languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=nirmalya-ghosh&theme=tokyonight&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&background=0D1117&ring=58A6FF&fire=FF6B6B&currStreakLabel=58A6FF" width="100%" alt="GitHub streak"/>
-
-</div>
-
----
-
-## 🎓 Education
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=700&color=58A6FF&center=true&vCenter=true&width=760&lines=Academic+timeline+with+strong+CSE+foundation;KIIT+CSE+%E2%80%A2+SGPA+9.45+%2F+10.0;ICSE+Class+X+%E2%80%A2+95%25" width="100%" alt="Education animation"/>
-
-<br/><br/>
-
-**Current Degree**
-
-<img src="https://img.shields.io/badge/2025--2029-KIIT%20University%20%7C%20B.Tech%20CSE%20%7C%20SGPA%209.45-1F6FEB?style=for-the-badge" alt="KIIT timeline"/>
-
-<br/><br/>
-
-**Senior Secondary**
-
-<img src="https://img.shields.io/badge/2025-Beachwood%20School%20%7C%20CBSE%20Class%20XII-238636?style=for-the-badge" alt="Beachwood timeline"/>
-
-<br/><br/>
-
-**Secondary**
-
-<img src="https://img.shields.io/badge/2023-St.%20Xavier%27s%20School%20%7C%20ICSE%20Class%20X%20%7C%2095%25-F97316?style=for-the-badge" alt="St Xavier timeline"/>
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/jdPMeyv9rn0hZHh8n9/giphy.gif" width="28" alt="Work animation"/> Work Experience
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=20&duration=2300&pause=650&color=F97316&center=true&vCenter=true&width=780&lines=Web+Development+Intern+%40+Oasis+Infobyte;Remote+internship+%E2%80%A2+Dec+2025+to+Jan+2026;Responsive+portfolio+%E2%80%A2+UI%2FUX+%E2%80%A2+clean+frontend+execution" width="100%" alt="Work animation"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Oasis%20Infobyte-Web%20Development%20Intern-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Role"/>
-<img src="https://img.shields.io/badge/Mode-Remote-58A6FF?style=for-the-badge&logo=googlemeet&logoColor=white" alt="Remote"/>
-<img src="https://img.shields.io/badge/Duration-Dec%202025%20to%20Jan%202026-10B981?style=for-the-badge&logo=calendar&logoColor=white" alt="Duration"/>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Built-Responsive%20Developer%20Portfolio-111827?style=flat-square&logo=html5&logoColor=white" alt="Built portfolio"/>
-<img src="https://img.shields.io/badge/Improved-Layout%20%2B%20Navigation%20%2B%20Usability-111827?style=flat-square&logo=figma&logoColor=white" alt="Improved UI"/>
-<img src="https://img.shields.io/badge/Delivered-Cross--device%20Interfaces-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Cross device"/>
-<img src="https://img.shields.io/badge/Focus-Performance%20%2B%20Clean%20Code-111827?style=flat-square&logo=lighthouse&logoColor=white" alt="Performance"/>
-
-<br/><br/>
-
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS](https://img.shields.io/badge/CSS-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Responsive Design](https://img.shields.io/badge/Responsive%20Design-111827?style=flat-square&logo=googlechrome&logoColor=white)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="28" alt="Project animation"/> Featured Projects
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2300&pause=700&color=58A6FF&center=true&vCenter=true&width=860&lines=Project+portfolio+with+data%2C+AI%2C+and+product+execution;AadhaarInsight+Pro%3A+5M%2B+records+%2B+forecasting+%2B+analytics;ASTRA-CARE%3A+rPPG+%2B+computer+vision+%2B+well-being+monitoring" width="100%" alt="Projects animation"/>
-
-<br/><br/>
-
-### AadhaarInsight Pro
-
-<a href="https://github.com/TyphoonCoder2007/UIDAI_DATA_HACKATHON_2026_NIRMALYAGHOSH">
-  <img src="https://img.shields.io/badge/AadhaarInsight%20Pro-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="AadhaarInsight Pro repository"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/AadhaarInsight%20Pro-5M%2B%20records%20across%2036%20states-58A6FF?style=for-the-badge&logo=databricks&logoColor=white" alt="AadhaarInsight impact"/>
-<img src="https://img.shields.io/badge/Forecasting-Linear%20Regression%20R2%200.53-10B981?style=for-the-badge&logo=scikit-learn&logoColor=white" alt="Forecasting"/>
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
-
-<br/><br/>
-
-### ASTRA-CARE
-
-<a href="https://github.com/TyphoonCoder2007/ASTRA-CARE">
-  <img src="https://img.shields.io/badge/ASTRA--CARE-View%20Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="ASTRA-CARE repository"/>
-</a>
-
-<br/>
-
-<img src="https://img.shields.io/badge/ASTRA--CARE-rPPG%20%2B%20CV%20health%20monitoring-A78BFA?style=for-the-badge&logo=opencv&logoColor=white" alt="ASTRA-CARE impact"/>
-<img src="https://img.shields.io/badge/Explainable%20AI-Safety%20focused%20escalation-F97316?style=for-the-badge&logo=openai&logoColor=white" alt="Explainable AI"/>
-
-<br/>
-
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-![Computer Vision](https://img.shields.io/badge/Computer%20Vision-7C3AED?style=flat-square&logo=opencv&logoColor=white)
-![Signal Processing](https://img.shields.io/badge/Signal%20Processing-10B981?style=flat-square&logo=python&logoColor=white)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/QssGEmpkyEOhBCb7e1/giphy.gif" width="28" alt="Tools animation"/> Tech Stack
-
-<div align="center">
-
-**Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-
-**AI, ML, and Data**
-
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-
-**Web, Cloud, and Tools**
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST%20API-005571?style=for-the-badge&logo=fastapi&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Kali Linux](https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/cIn5fTcjnDMqg/giphy.gif" width="28" alt="LeetCode animation"/> LeetCode Stats
-
-<div align="center">
-
-<img src="https://leetcard.jacoblin.cool/nirmalya2127?theme=dark&font=JetBrains%20Mono&ext=heatmap&border=0" width="100%" alt="LeetCode heatmap and solved stats card"/>
-
-<br/><br/>
-
-![Solved](https://img.shields.io/badge/Solved-430-00C853?style=for-the-badge&logo=leetcode&logoColor=white)
-![Easy](https://img.shields.io/badge/Easy-129-2ECC71?style=for-the-badge&logo=leetcode&logoColor=white)
-![Medium](https://img.shields.io/badge/Medium-238-F1C40F?style=for-the-badge&logo=leetcode&logoColor=black)
-![Hard](https://img.shields.io/badge/Hard-63-E74C3C?style=for-the-badge&logo=leetcode&logoColor=white)
-![Ranking](https://img.shields.io/badge/Global%20Ranking-255512-58A6FF?style=for-the-badge&logo=leetcode&logoColor=white)
-
-</div>
-
----
-
-## <img src="https://media.giphy.com/media/26u4cqiYI30juCOGY/giphy.gif" width="28" alt="Achievement animation"/> Achievements & Certifications
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=20&duration=2300&pause=700&color=A78BFA&center=true&vCenter=true&width=860&lines=Recognition+wall+%E2%80%A2+hackathons+%E2%80%A2+certifications;Top+350+-+Apple+Swift+Student+Challenge+2026;NASA+Galactic+Problem+Solver+%2B+HackerRank+SWE+Certified" width="100%" alt="Achievements animation"/>
-
-<br/><br/>
-
-**Competitive Recognition**
-
-![Apple](https://img.shields.io/badge/Top%20350-Apple%20Swift%20Student%20Challenge%202026-000000?style=for-the-badge&logo=apple&logoColor=white)
-<br/>
-![NASA](https://img.shields.io/badge/NASA%20Space%20Apps%202025-Galactic%20Problem%20Solver-0B3D91?style=for-the-badge&logo=nasa&logoColor=white)
-<br/>
-![Dark Route](https://img.shields.io/badge/Dark%20Route%20Hackathon-Finalist-7C3AED?style=for-the-badge&logo=rocket&logoColor=white)
-<br/>
-![UIDAI](https://img.shields.io/badge/UIDAI%20Data%20Hackathon-AadhaarInsight%20Pro-58A6FF?style=for-the-badge&logo=databricks&logoColor=white)
-<br/>
-![LeetCode](https://img.shields.io/badge/DSA-430%20LeetCode%20Solved-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)
-
-<br/><br/>
-
-**Certifications & Programs**
-
-![HackerRank](https://img.shields.io/badge/HackerRank-SWE%20Certified-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white)
-<br/>
-![Oracle](https://img.shields.io/badge/Oracle-OCI%20AI%20Foundations-F80000?style=for-the-badge&logo=oracle&logoColor=white)
-<br/>
-![Google](https://img.shields.io/badge/Google-Analytics%20Certified-4285F4?style=for-the-badge&logo=google&logoColor=white)
-<br/>
-![Kaggle](https://img.shields.io/badge/Kaggle-ML%20Intensive-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)
-<br/>
-![UiPath](https://img.shields.io/badge/UiPath-Agentic%20AI%20Bootcamp-FF6C37?style=for-the-badge&logo=uipath&logoColor=white)
-
-</div>
-
----
-
-## 🟩 Contribution Activity
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=19&duration=2600&pause=900&color=A7F3D0&center=true&vCenter=true&width=760&lines=Consistency+in+public+building;Daily+GitHub+activity+visualized+automatically" width="100%" alt="Contribution activity animation"/>
-
-<br/><br/>
+<details>
+<summary><strong>GitHub contribution activity</strong></summary>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake.svg"/>
-  <img src="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake animation"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/nirmalya-ghosh/nirmalya-ghosh/output/github-contribution-grid-snake.svg" alt="Animated GitHub contribution calendar for Nirmalya Ghosh" width="100%">
 </picture>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Auto--updated-Daily-10B981?style=for-the-badge&logo=githubactions&logoColor=white" alt="Daily auto update"/>
-<img src="https://img.shields.io/badge/Powered%20by-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions"/>
-
-</div>
+</details>
 
 ---
 
-## 💡 Engineering Principle
-
-<div align="center">
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <b>Clean systems scale better than clever shortcuts.</b><br/>
-      <sub>I build with clarity, measurable impact, and long-term maintainability in mind.</sub>
-    </td>
-  </tr>
-</table>
-
-</div>
-
----
-
-## 🤝 Connect With Me
-
-<div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=800&size=20&duration=2600&pause=900&color=A7F3D0&center=true&vCenter=true&width=760&lines=Open+to+AI%2FML+internships%2C+research%2C+and+full-stack+roles;Let%27s+connect+around+ML%2C+data%2C+and+product+engineering" width="100%" alt="Contact typing animation"/>
-
-<br/><br/>
-
-**Professional Profiles**
-
-<br/>
-
-<a href="https://www.linkedin.com/in/nirmalya-ghosh-422569377/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect%20Professionally-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/nirmalya-ghosh">
-  <img src="https://img.shields.io/badge/GitHub-Explore%20My%20Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://nirmalyaghosh.netlify.app">
-  <img src="https://img.shields.io/badge/Portfolio-View%20Live%20Work-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://leetcode.com/u/nirmalya2127/">
-  <img src="https://img.shields.io/badge/LeetCode-DSA%20Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-</a>
-
-<br/><br/>
-
-**Direct Contact**
-
-<br/>
-
-<a href="mailto:nirmalyaghosh2127@gmail.com">
-  <img src="https://img.shields.io/badge/Email-nirmalyaghosh2127%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-<a href="https://wa.me/918967836222">
-  <img src="https://img.shields.io/badge/WhatsApp-%2B91%208967836222-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
-</a>
-
-<br/><br/>
-
-**Communication**
-
-<br/>
-
-![English](https://img.shields.io/badge/English-Fluent-2196F3?style=for-the-badge)
-![Hindi](https://img.shields.io/badge/Hindi-Fluent-FF9800?style=for-the-badge)
-![Bengali](https://img.shields.io/badge/Bengali-Fluent-4CAF50?style=for-the-badge)
-
-</div>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:123456,100:0D1117&height=135&section=footer&text=Thanks%20for%20visiting&fontSize=22&fontColor=A7F3D0&fontAlignY=68&animation=twinkling" width="100%" alt="Animated footer"/>
-
-</div>
+**Have a project or opportunity in mind?** [Email me](mailto:nirmalyaghosh2127@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/nirmalya-ghosh-422569377/).

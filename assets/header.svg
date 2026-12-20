@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title">
+  <title id="title">Nirmalya Ghosh · Computer Science at KIIT University</title>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".25">
+      <stop stop-color="#06142f"/><stop offset=".6" stop-color="#0b2354"/><stop offset="1" stop-color="#123a84"/>
+    </linearGradient>
+    <linearGradient id="ink">
+      <stop stop-color="#326aff" stop-opacity="0"/><stop offset=".32" stop-color="#488aff"/><stop offset=".67" stop-color="#65f4ff"/><stop offset="1" stop-color="#6096ff"/>
+    </linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a9cdff" opacity=".22"/></pattern>
+  </defs>
+  <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
+  <rect x="610" width="574" height="270" fill="url(#grid)"/>
+  <g fill="none" stroke="url(#ink)" stroke-width="1.6">
+    <path d="M400 320 C655 307 694 32 886 130 S1060 368 1280 15" opacity="0.32"/>
+    <path d="M400 317 C655 303 694 43 886 134 S1060 355 1280 19" opacity="0.34"/>
+    <path d="M400 314 C655 299 694 54 886 138 S1060 342 1280 23" opacity="0.36"/>
+    <path d="M400 311 C655 295 694 65 886 142 S1060 329 1280 27" opacity="0.39"/>
+    <path d="M400 308 C655 291 694 76 886 146 S1060 316 1280 31" opacity="0.41"/>
+    <path d="M400 305 C655 287 694 87 886 150 S1060 303 1280 35" opacity="0.43"/>
+    <path d="M400 302 C655 283 694 98 886 154 S1060 290 1280 39" opacity="0.45"/>
+    <path d="M400 299 C655 279 694 109 886 158 S1060 277 1280 43" opacity="0.47"/>
+    <path d="M400 296 C655 275 694 120 886 162 S1060 264 1280 47" opacity="0.50"/>
+    <path d="M400 293 C655 271 694 131 886 166 S1060 251 1280 51" opacity="0.52"/>
+    <path d="M400 290 C655 267 694 142 886 170 S1060 238 1280 55" opacity="0.54"/>
+    <path d="M400 287 C655 263 694 153 886 174 S1060 225 1280 59" opacity="0.56"/>
+    <path d="M400 284 C655 259 694 164 886 178 S1060 212 1280 63" opacity="0.59"/>
+    <path d="M400 281 C655 255 694 175 886 182 S1060 199 1280 67" opacity="0.61"/>
+    <path d="M400 278 C655 251 694 186 886 186 S1060 186 1280 71" opacity="0.63"/>
+    <path d="M400 275 C655 247 694 197 886 190 S1060 173 1280 75" opacity="0.65"/>
+    <path d="M400 272 C655 243 694 208 886 194 S1060 160 1280 79" opacity="0.67"/>
+    <path d="M400 269 C655 239 694 219 886 198 S1060 147 1280 83" opacity="0.70"/>
+    <path d="M400 266 C655 235 694 230 886 202 S1060 134 1280 87" opacity="0.72"/>
+    <path d="M400 263 C655 231 694 241 886 206 S1060 121 1280 91" opacity="0.74"/>
+    <path d="M400 260 C655 227 694 252 886 210 S1060 108 1280 95" opacity="0.76"/>
+    <path d="M400 257 C655 223 694 263 886 214 S1060 95 1280 99" opacity="0.78"/>
+    <path d="M400 254 C655 219 694 274 886 218 S1060 82 1280 103" opacity="0.81"/>
+    <path d="M400 251 C655 215 694 285 886 222 S1060 69 1280 107" opacity="0.83"/>
+    <path d="M400 248 C655 211 694 296 886 226 S1060 56 1280 111" opacity="0.85"/>
+    <path d="M400 245 C655 207 694 307 886 230 S1060 43 1280 115" opacity="0.87"/>
+    <path d="M400 242 C655 203 694 318 886 234 S1060 30 1280 119" opacity="0.90"/>
+    <path d="M400 239 C655 199 694 329 886 238 S1060 17 1280 123" opacity="0.92"/>
+    <path d="M400 236 C655 195 694 340 886 242 S1060 4 1280 127" opacity="0.94"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path d="M56 59h45" stroke="#58e4eb" stroke-width="5"/>
+    <text x="119" y="66" fill="#9aebff" font-size="20" letter-spacing="3" font-weight="600">KIIT UNIVERSITY   /   COMPUTER SCIENCE</text>
+    <text x="51" y="161" font-size="85" fill="white" letter-spacing="-3" font-weight="700">Nirmalya Ghosh</text>
+    <text x="56" y="218" font-size="28" fill="#cee3ff">Software engineering  ·  AI/ML  ·  Cybersecurity</text>
+  </g>
+</svg>
