@@ -17,12 +17,12 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 ## Developer activity
 
 <!-- github:start -->
-**172 contributions** over 28 days · **7 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
+**173 contributions** over 28 days · **7 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
 
-[![GitHub activity: 172 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg)](https://github.com/nirmalya-ghosh?tab=repositories)
+[![GitHub activity: 173 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-20 07:17 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-20 07:18 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
