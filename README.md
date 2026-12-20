@@ -14,6 +14,42 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 
 **Open to internships, research and engineering collaborations.** I'm especially interested in software engineering, AI/ML and cybersecurity.
 
+## Developer activity
+
+<!-- github:start -->
+**171 contributions** over 28 days · **7 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
+
+[![GitHub activity: 171 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg)](https://github.com/nirmalya-ghosh?tab=repositories)
+
+<details>
+<summary>Recently pushed repositories · 2026-12-20 07:12 UTC</summary>
+
+| Repository | Primary language | Last push (UTC) |
+| :--- | :--- | :--- |
+| [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio) | TypeScript | 2026-12-20 |
+| [StructureX](https://github.com/nirmalya-ghosh/StructureX) | JavaScript | 2026-12-19 |
+| [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) | TypeScript | 2026-12-19 |
+
+</details>
+<!-- github:end -->
+
+<!-- leetcode:start -->
+**488 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
+
+[![LeetCode: 488 solved — 138 easy, 272 medium, 78 hard. Contest rating 1737](assets/leetcode.svg)](https://leetcode.com/u/nirmalya2127/)
+
+<details>
+<summary>Recent accepted problems · 2026-12-20 07:12 UTC</summary>
+
+- [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) · 2026-12-11
+- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · 2026-08-03
+- [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) · 2026-07-24
+
+</details>
+<!-- leetcode:end -->
+
+<sub>Public stats checked every three hours. Snapshots change when the data changes. [Open my interactive activity calendar](https://nirmalya-portfolio.vercel.app/#proof) · [Check refresh status](https://github.com/nirmalya-ghosh/nirmalya-ghosh/actions/workflows/profile.yml)</sub>
+
 ## Selected work
 
 <p align="center">
@@ -55,7 +91,6 @@ I built the check-in and dashboard prototype. A React interface pairs a camera p
 
 - **Oasis Infobyte** · Web development intern, December 2025 – January 2026. Built responsive interfaces and received [Star Performer recognition](https://nirmalya-portfolio.vercel.app/#internships).
 - **NASA** · Received a [letter of recognition](https://nirmalya-portfolio.vercel.app/achievements#recognition) in June 2026 for responsible security reporting.
-- **LeetCode Knight** · [Contest history and solutions](https://leetcode.com/u/nirmalya2127/).
 
 <details>
 <summary><strong>GitHub contribution activity</strong></summary>

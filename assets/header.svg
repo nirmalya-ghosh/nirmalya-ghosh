@@ -1,5 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title">
   <title id="title">Nirmalya Ghosh · Computer Science at KIIT University</title>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .wave {animation:float 9s ease-in-out infinite alternate}
+      @keyframes float {from{transform:translateY(-5px)} to{transform:translateY(9px)}}
+    }
+  </style>
   <defs>
     <linearGradient id="bg" x2="1" y2=".25">
       <stop stop-color="#06142f"/><stop offset=".6" stop-color="#0b2354"/><stop offset="1" stop-color="#123a84"/>
@@ -11,7 +17,7 @@
   </defs>
   <rect width="1200" height="280" rx="24" fill="url(#bg)"/>
   <rect x="610" width="574" height="270" fill="url(#grid)"/>
-  <g fill="none" stroke="url(#ink)" stroke-width="1.6">
+  <g class="wave" fill="none" stroke="url(#ink)" stroke-width="1.6">
     <path d="M400 320 C655 307 694 32 886 130 S1060 368 1280 15" opacity="0.32"/>
     <path d="M400 317 C655 303 694 43 886 134 S1060 355 1280 19" opacity="0.34"/>
     <path d="M400 314 C655 299 694 54 886 138 S1060 342 1280 23" opacity="0.36"/>
