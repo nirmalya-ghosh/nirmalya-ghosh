@@ -19,10 +19,10 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 <!-- github:start -->
 **173 contributions** over 28 days · **7 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
 
-[![GitHub activity: 173 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg)](https://github.com/nirmalya-ghosh?tab=repositories)
+[![GitHub activity: 173 contributions over 28 days, 7 active days, 50 public non-fork repositories](assets/github.svg?v=1797751217363)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-20 07:18 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-20 07:20 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
@@ -36,10 +36,10 @@ I'm **Nirmalya Ghosh**, a second-year B.Tech Computer Science student at **KIIT 
 <!-- leetcode:start -->
 **488 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
 
-[![LeetCode: 488 solved — 138 easy, 272 medium, 78 hard. Contest rating 1737](assets/leetcode.svg)](https://leetcode.com/u/nirmalya2127/)
+[![LeetCode: 488 solved — 138 easy, 272 medium, 78 hard. Contest rating 1737](assets/leetcode.svg?v=1797751217363)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2026-12-20 07:17 UTC</summary>
+<summary>Recent accepted problems · 2026-12-20 07:20 UTC</summary>
 
 - [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) · 2026-12-11
 - [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · 2026-08-03

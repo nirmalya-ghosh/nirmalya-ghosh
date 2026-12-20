@@ -86,7 +86,7 @@ async function github(){
  return {file:"github",svg:panel("GITHUB   /   ACTIVITY","Snapshot   ·   "+stamp,svg),
    md:`**${total} contributions** over 28 days · **${active} active days** · Latest push · [${recentRepos[0].name}](${recentRepos[0].url})
 
-[![GitHub activity: ${total} contributions over 28 days, ${active} active days, ${repos.length} public non-fork repositories](assets/github.svg)](https://github.com/${owner}?tab=repositories)
+[![GitHub activity: ${total} contributions over 28 days, ${active} active days, ${repos.length} public non-fork repositories](assets/github.svg?v=${now.getTime()})](https://github.com/${owner}?tab=repositories)
 
 <details>
 <summary>Recently pushed repositories · ${stamp}</summary>
@@ -124,7 +124,7 @@ async function leetcode(){
  return {file:"leetcode",svg:panel("LEETCODE   /   PROBLEM SOLVING","Snapshot   ·   "+stamp,svg),
  md:`**${All} problems solved** · **${rating} contest rating** · [LeetCode profile](https://leetcode.com/u/${username}/)
 
-[![LeetCode: ${All} solved — ${Easy} easy, ${Medium} medium, ${Hard} hard. Contest rating ${rating}](assets/leetcode.svg)](https://leetcode.com/u/${username}/)
+[![LeetCode: ${All} solved — ${Easy} easy, ${Medium} medium, ${Hard} hard. Contest rating ${rating}](assets/leetcode.svg?v=${now.getTime()})](https://leetcode.com/u/${username}/)
 
 <details>
 <summary>Recent accepted problems · ${stamp}</summary>
@@ -142,7 +142,7 @@ for(const fetchReport of [github,leetcode]){
    const a=readme.indexOf(start),b=readme.indexOf(end);
    assert(a>=0&&b>a);
    const path="assets/"+file+".svg";
-   const normalized=s=>s.replace(/\d{4}-\d\d-\d\d \d\d:\d\d UTC/g,"").replace(/\r\n/g,"\n");
+   const normalized=s=>s.replace(/\?v=\d+/g,"?v=").replace(/\d{4}-\d\d-\d\d \d\d:\d\d UTC/g,"").replace(/\r\n/g,"\n");
    const block=start+"\n"+md+"\n"+end;
    let previous="";
    try{previous=readFileSync(path,"utf8")}catch(e){if(e.code!=="ENOENT")throw e}
