@@ -47,33 +47,33 @@
 ## Developer activity
 
 <!-- github:start -->
-**200 contributions** over 28 days · **8 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
+**210 contributions** over 28 days · **8 active days** · Latest push · [AWS_GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH)
 
-[![GitHub activity: 200 contributions over 28 days, 8 active days, 50 public non-fork repositories](assets/github.svg?v=1797850563344)](https://github.com/nirmalya-ghosh?tab=repositories)
+[![GitHub activity: 210 contributions over 28 days, 8 active days, 50 public non-fork repositories](assets/github.svg?v=1797887492981)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-21 10:56 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-21 21:11 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
+| [AWS\_GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH) | TypeScript | 2026-12-21 |
+| [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) | TypeScript | 2026-12-21 |
 | [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio) | TypeScript | 2026-12-21 |
-| [StructureX](https://github.com/nirmalya-ghosh/StructureX) | JavaScript | 2026-12-19 |
-| [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) | TypeScript | 2026-12-19 |
 
 </details>
 <!-- github:end -->
 
 <!-- leetcode:start -->
-**488 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
+**500 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
 
-[![LeetCode: 488 solved — 138 easy, 272 medium, 78 hard. Contest rating 1737](assets/leetcode.svg?v=1797751217363)](https://leetcode.com/u/nirmalya2127/)
+[![LeetCode: 500 solved — 144 easy, 277 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1797887492981)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2026-12-20 07:20 UTC</summary>
+<summary>Recent accepted problems · 2026-12-21 21:11 UTC</summary>
 
-- [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) · 2026-12-11
-- [First Missing Positive](https://leetcode.com/problems/first-missing-positive/) · 2026-08-03
-- [Kids With the Greatest Number of Candies](https://leetcode.com/problems/kids-with-the-greatest-number-of-candies/) · 2026-07-24
+- [Transpose File](https://leetcode.com/problems/transpose-file/) · 2026-12-21
+- [Tenth Line](https://leetcode.com/problems/tenth-line/) · 2026-12-21
+- [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) · 2026-12-21
 
 </details>
 <!-- leetcode:end -->
