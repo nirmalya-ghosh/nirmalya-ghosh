@@ -66,10 +66,10 @@
 <!-- leetcode:start -->
 **500 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
 
-[![LeetCode: 500 solved — 144 easy, 277 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1797887492981)](https://leetcode.com/u/nirmalya2127/)
+[![LeetCode: 500 solved — 144 easy, 277 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1798138780042)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2026-12-21 21:11 UTC</summary>
+<summary>Recent accepted problems · 2026-12-24 18:59 UTC</summary>
 
 - [Transpose File](https://leetcode.com/problems/transpose-file/) · 2026-12-21
 - [Tenth Line](https://leetcode.com/problems/tenth-line/) · 2026-12-21
