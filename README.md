@@ -49,10 +49,10 @@
 <!-- github:start -->
 **213 contributions** over 28 days · **10 active days** · Latest push · [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio)
 
-[![GitHub activity: 213 contributions over 28 days, 10 active days, 50 public non-fork repositories](assets/github.svg?v=1797989375259)](https://github.com/nirmalya-ghosh?tab=repositories)
+[![GitHub activity: 213 contributions over 28 days, 10 active days, 50 public non-fork repositories](assets/github.svg?v=1798076159636)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-23 01:29 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-24 01:35 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
