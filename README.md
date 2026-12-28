@@ -64,16 +64,16 @@
 <!-- github:end -->
 
 <!-- leetcode:start -->
-**500 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
+**501 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
 
-[![LeetCode: 500 solved — 144 easy, 277 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1798138780042)](https://leetcode.com/u/nirmalya2127/)
+[![LeetCode: 501 solved — 144 easy, 278 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1798459023725)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2026-12-24 18:59 UTC</summary>
+<summary>Recent accepted problems · 2026-12-28 11:57 UTC</summary>
 
+- [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) · 2026-12-28
 - [Transpose File](https://leetcode.com/problems/transpose-file/) · 2026-12-21
 - [Tenth Line](https://leetcode.com/problems/tenth-line/) · 2026-12-21
-- [Game Play Analysis I](https://leetcode.com/problems/game-play-analysis-i/) · 2026-12-21
 
 </details>
 <!-- leetcode:end -->
