@@ -47,18 +47,18 @@
 ## Developer activity
 
 <!-- github:start -->
-**215 contributions** over 28 days · **11 active days** · Latest push · [VISTRA-Field-Downloads](https://github.com/nirmalya-ghosh/VISTRA-Field-Downloads)
+**215 contributions** over 28 days · **11 active days** · Latest push · [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU)
 
-[![GitHub activity: 215 contributions over 28 days, 11 active days, 51 public non-fork repositories](assets/github.svg?v=1798529253243)](https://github.com/nirmalya-ghosh?tab=repositories)
+[![GitHub activity: 215 contributions over 28 days, 11 active days, 51 public non-fork repositories](assets/github.svg?v=1798565170627)](https://github.com/nirmalya-ghosh?tab=repositories)
 
 <details>
-<summary>Recently pushed repositories · 2026-12-29 07:27 UTC</summary>
+<summary>Recently pushed repositories · 2026-12-29 17:26 UTC</summary>
 
 | Repository | Primary language | Last push (UTC) |
 | :--- | :--- | :--- |
+| [PRANSETU](https://github.com/nirmalya-ghosh/PRANSETU) | TypeScript | 2026-12-29 |
 | [VISTRA-Field-Downloads](https://github.com/nirmalya-ghosh/VISTRA-Field-Downloads) | — | 2026-12-29 |
 | [nirmalya-portfolio](https://github.com/nirmalya-ghosh/nirmalya-portfolio) | TypeScript | 2026-12-22 |
-| [AWS\_GLITCH](https://github.com/nirmalya-ghosh/AWS_GLITCH) | TypeScript | 2026-12-21 |
 
 </details>
 <!-- github:end -->
