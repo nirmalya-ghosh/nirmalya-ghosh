@@ -64,16 +64,16 @@
 <!-- github:end -->
 
 <!-- leetcode:start -->
-**502 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
+**503 problems solved** · **1737 contest rating** · [LeetCode profile](https://leetcode.com/u/nirmalya2127/)
 
-[![LeetCode: 502 solved — 145 easy, 278 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1798847632932)](https://leetcode.com/u/nirmalya2127/)
+[![LeetCode: 503 solved — 146 easy, 278 medium, 79 hard. Contest rating 1737](assets/leetcode.svg?v=1798907220011)](https://leetcode.com/u/nirmalya2127/)
 
 <details>
-<summary>Recent accepted problems · 2027-01-01 23:53 UTC</summary>
+<summary>Recent accepted problems · 2027-01-02 16:27 UTC</summary>
 
+- [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) · 2027-01-02
 - [First Bad Version](https://leetcode.com/problems/first-bad-version/) · 2027-01-01
 - [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) · 2026-12-28
-- [Transpose File](https://leetcode.com/problems/transpose-file/) · 2026-12-21
 
 </details>
 <!-- leetcode:end -->
